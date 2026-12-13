@@ -416,10 +416,10 @@ docker run -p 5000:5000 nsvqa-backend
 ## Authors
 
 - **Team** - Bilal-73 (GitHub)
-- **Contributors** - Fahad, Azka, Daniyal
+- **Contributors** - Fahad, Azka,Raja Daniyal
 
 ## Support & Contact
 
 For issues, questions, or contributions:
-- GitHub Issues: https://github.com/Bilal-73/NSVQA-with-Reasoning/issues
-- Email: [acc.bilalimran@example.com]
+- GitHub Issues: https://github.com/rajadaniyalkiyani/issues
+- Email: [rajadaniyal@example.com]
